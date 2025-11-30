@@ -10,6 +10,8 @@
       android:allowBackup="false"
       android:theme="@style/AppTheme"
       android:usesCleartextTraffic="${usesCleartextTraffic}"
+      xmlns:tools="http://schemas.android.com/tools"
+      tools:replace="android:theme"
       android:supportsRtl="true">
       <activity
         android:name=".MainActivity"

@@ -95,3 +95,42 @@ To learn more about React Native, take a look at the following resources:
 - [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
 - [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
 - [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+
+
+Pay U Integration
+```bash
+npm install payu-non-seam-less-react --save
+npm i js-sha512
+```
+You will face Build error 
+
+Fix
+
+```
+Go to android/build.gradle
+```
+Add this after 
+apply plugin: "com.facebook.react.rootproject"
+```
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+        maven { url "https://phonepe.mycloudrepo.io/public/repositories/phonepe-intentsdk-android" }
+    }
+}
+```
+
+Still New error to be fixed
+
+Go to AndroidManifest.xml
+
+```
+tools:replace="android:theme"
+xmlns:tools="http://schemas.android.com/tools"
+ add it to application
+```
+
+Now the the package is added succesfully
+
+
